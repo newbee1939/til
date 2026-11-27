@@ -11,6 +11,7 @@
 - [ ] AI Agentを組み込む
     - File Searchとかも使えるかも
 - Cloud Run Autoscaler
+- twelve factor app
 - L7, L4
 - asn as number
 - wireshark ネットワークの流れをビジュアライズ
@@ -33,6 +34,10 @@
 - [ ] 投稿日数の表示
 - [ ] 多言語対応
 - [ ]リポジト専用のSkillを作成する
+    - 徹底的に深く掘るためのSkill
+    - あと一歩深堀する
+    - 自分の言葉で書く。AIを使わない
+    - アクティブリコール
 - [ ] textlintの導入
 - [ ] SEO
 - [ ] eBPF
@@ -54,6 +59,7 @@
 - githubで人生を管理する: https://zenn.dev/hand_dot/articles/85c9640b7dcc66
 - 毎日の作業を Claude Code 経由にしたら、 ノウハウがコードになった: https://speakerdeck.com/kossykinto/turning-daily-work-into-code-with-claude-code-skills
 - 思いつきで作ったAIツールが5000スターを獲得した話: https://zenn.dev/yamadashy/articles/ai-tool-repomix-5000-star
+- カテゴリ別に表示
 - 日頃から「なぜこの技術を使っているのか」「この技術の長所と短所は何か」「代替手段と比較してどうか」といったことを言語化する習慣をつけるためのTILのテンプレ
     - CLAUDE.mdにルールを記載してもいいかも
     - アウトプットしながら自動で日報を作れるように
